@@ -203,10 +203,10 @@
 
 ```text
 💬 Programming Languages: 
-RGBDS Assembly           6 mins              █████████████████████████   100.00 % 
+C                        14 mins             █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Neovim                   6 mins              █████████████████████████   100.00 % 
+Neovim                   14 mins             █████████████████████████   100.00 % 
 ```
 
 
