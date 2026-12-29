@@ -30,16 +30,22 @@
 <br clear="left"/>
 <hr style="border: 1px solid #333; margin-top: 10px; margin-bottom: 10px;">
 <div>
-<h2>Now - Next</h2>
-<div style="font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; font-size: 13px; line-height: 1.9; color: #e6edf3; background-color: #0d1117; border: 1px solid #30363d; border-radius: 8px; padding: 18px 22px;">
-
-<div><span style="color: #6e7681;">active</span> &nbsp;&nbsp;&nbsp; HTB & THM labs (Red/Blue/General)</div>
-<div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Application Security for Developers and DevOps IBM</div>
-<div><span style="color: #6e7681;">queued</span> &nbsp;&nbsp;&nbsp; Coursera courses in progress:</div>
-<div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; · Understanding and Visualizing Data with Python</div>
-<div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; · Inferential Statistical Analysis with Python</div>
-<div><span style="color: #6e7681;">next</span> &nbsp;&nbsp;&nbsp;&nbsp; DevOps fundamentals (Linux internals, Git, Docker, K8s, GitLab CI)</div>
-</div>
+  <h2>Now - Next</h2>
+  <table width="100%" style="background-color: #0d1117; border: 1px solid #30363d; border-radius: 8px;">
+    <tr>
+      <td width="58%" valign="middle" style="font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; font-size: 13px; line-height: 1.9; color: #e6edf3; padding: 18px 22px; border: none;">
+        <div><span style="color: #6e7681;">active</span> &nbsp;&nbsp;&nbsp; HTB &amp; THM labs (Red/Blue/General)</div>
+        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Application Security for Developers and DevOps IBM</div>
+        <div><span style="color: #6e7681;">queued</span> &nbsp;&nbsp;&nbsp; Coursera courses in progress:</div>
+        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; · Understanding and Visualizing Data with Python</div>
+        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; · Inferential Statistical Analysis with Python</div>
+        <div><span style="color: #6e7681;">next</span> &nbsp;&nbsp;&nbsp;&nbsp; DevOps fundamentals (Linux internals, Git, Docker, K8s, GitLab CI)</div>
+      </td>
+      <td width="42%" valign="middle" align="center" style="padding: 14px 18px 14px 0; border: none;">
+        <img src="saturn.jpg" alt="Saturn engraving" width="100%" style="border-radius: 6px; border: 1px solid #30363d;" />
+      </td>
+    </tr>
+  </table>
 </div>
 <hr style="border: 1px solid #333;">
 
