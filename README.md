@@ -20,10 +20,10 @@
 
 <div style="font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; font-size: 13px; line-height: 1.9; color: #e6edf3; background-color: #0d1117; border: 1px solid #30363d; border-radius: 8px; padding: 18px 22px;">
   <h3 style="color: #6e7681;">Hi, my name's Artem</h3>
-  <div><span style="color: #6e7681;">role</span> &nbsp;&nbsp;&nbsp; Self-taught systems/security programmer</div>
-  <div><span style="color: #6e7681;">focus</span> &nbsp;&nbsp; x86-64 asm & reverse engineering</div>
-  <div><span style="color: #6e7681;">stack</span> &nbsp;&nbsp; C, Python, NASM (in progress)</div>
-  <div><span style="color: #6e7681;">setup</span> &nbsp;&nbsp; Arch Linux · Vim/NeoVim/Sublime Text</div>
+  <div><span style="color: #6e7681;">role</span> &nbsp;&nbsp;&nbsp; Self-taught DevSecOps/NetSec Engineer</div>
+  <div><span style="color: #6e7681;">focus</span> &nbsp;&nbsp; DevOps, HTB & THM labs (Red/Blue Team)</div>
+  <div><span style="color: #6e7681;">stack</span> &nbsp;&nbsp; C, Python </div>
+  <div><span style="color: #6e7681;">setup</span> &nbsp;&nbsp; Arch Linux · NeoVim</div>
   <div><span style="color: #6e7681;">based</span> &nbsp;&nbsp; Ukraine</div>
 </div>
 
@@ -33,13 +33,12 @@
 <h2>Now - Next</h2>
 <div style="font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; font-size: 13px; line-height: 1.9; color: #e6edf3; background-color: #0d1117; border: 1px solid #30363d; border-radius: 8px; padding: 18px 22px;">
 
-<div><span style="color: #6e7681;">active</span> &nbsp;&nbsp;&nbsp; pwn.college — closing the C ↔ x86-64 asm gap</div>
-<div><span style="color: #6e7681;">queued</span> &nbsp;&nbsp;&nbsp; 3 Coursera courses, starting ~Sep 22:</div>
+<div><span style="color: #6e7681;">active</span> &nbsp;&nbsp;&nbsp; HTB & THM labs (Red/Blue/General)</div>
+<div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Application Security for Developers and DevOps IBM</div>
+<div><span style="color: #6e7681;">queued</span> &nbsp;&nbsp;&nbsp; Coursera courses in progress:</div>
 <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; · Understanding and Visualizing Data with Python</div>
 <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; · Inferential Statistical Analysis with Python</div>
-<div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; · Application Security for Developers and DevOps Professionals</div>
-<div><span style="color: #6e7681;">also</span> &nbsp;&nbsp;&nbsp;&nbsp; picking algebra/math back up</div>
-<div><span style="color: #6e7681;">next</span> &nbsp;&nbsp;&nbsp;&nbsp; reverse engineering, deeper binary exploitation</div>
+<div><span style="color: #6e7681;">next</span> &nbsp;&nbsp;&nbsp;&nbsp; DevOps fundamentals (Linux internals, Git, Docker, K8s, GitLab CI)</div>
 </div>
 </div>
 <hr style="border: 1px solid #333;">
@@ -57,43 +56,42 @@
     </thead>
     <tbody>
       <tr>
-        <td style="color: #e6edf3; font-weight: bold;">Security Tooling</td>
+        <td style="color: #e6edf3; font-weight: bold;">Offensive & Defensive Labs</td>
         <td>
-          <code>Log Analysis & Alerting</code> <code>IOC / Threat Correlation</code><br />
-          <code>C</code> <code>GTK3</code> <code>SQLite3</code> <code>libcurl</code> <code>pthreads</code>
+          <code>Hack The Box</code> <code>TryHackMe</code> <code>Burp Suite</code><br />
+          <code>PortSwigger</code> <code>picoCTF</code>
         </td>
         <td align="center">
           <span style="background: #ffffff11; color: #e6edf3; border: 1px solid #30363d; border-radius: 6px; padding: 2px 6px; font-size: 11px;">Active</span>
         </td>
       </tr>
       <tr>
-        <td style="color: #e6edf3; font-weight: bold;">Binary Exploitation & RE</td>
+        <td style="color: #e6edf3; font-weight: bold;">DevSecOps & Systems</td>
         <td>
-          <code>x86-64 Assembly (NASM)</code> <code>Reverse Engineering</code> <code>pwn.college</code><br />
-          <code>picoCTF</code> <code>Godbolt / Compiler Explorer</code>
+          <code>Linux CLI & Admin</code> <code>Docker</code> <code>CI/CD</code><br />
+          <code>Git</code> <code>Kubernetes Basics</code> <code>Bash</code>
         </td>
         <td align="center">
-          <span style="background: #ffffff11; color: #e6edf3; border: 1px solid #30363d; border-radius: 6px; padding: 2px 6px; font-size: 11px;">Learning</span>
+          <span style="background: #ffffff11; color: #e6edf3; border: 1px solid #30363d; border-radius: 6px; padding: 2px 6px; font-size: 11px;">Starting</span>
         </td>
       </tr>
       <tr>
-        <td style="color: #e6edf3; font-weight: bold;">Network & DevSecOps</td>
+        <td style="color: #e6edf3; font-weight: bold;">Networking</td>
         <td>
-          <code>Network Security</code> <code>Linux Administration</code> <code>Docker</code><br />
-          <code>DevSecOps Practices</code> <code>CI/CD Fundamentals</code>
+          <code>TCP/IP</code> <code>Wireshark</code> <code>Nmap</code><br />
+          <code>Network Security</code> <code>IBM Cert</code>
         </td>
         <td align="center">
-          <span style="background: #ffffff11; color: #e6edf3; border: 1px solid #30363d; border-radius: 6px; padding: 2px 6px; font-size: 11px;">In Progress</span>
+          <span style="background: #ffffff11; color: #e6edf3; border: 1px solid #30363d; border-radius: 6px; padding: 2px 6px; font-size: 11px;">Solid Base</span>
         </td>
       </tr>
       <tr>
-        <td style="color: #e6edf3; font-weight: bold;">Applied Cryptography</td>
+        <td style="color: #e6edf3; font-weight: bold;">Systems & Embedded</td>
         <td>
-          <code>Cryptography Fundamentals</code> <code>CryptoHack</code> <code>Encoding Schemes</code><br />
-          <code>Hex / Base64 / ROT13</code>
+          <code>ESP32 / Embedded</code>
         </td>
         <td align="center">
-          <span style="background: #ffffff11; color: #e6edf3; border: 1px solid #30363d; border-radius: 6px; padding: 2px 6px; font-size: 11px;">Learning</span>
+          <span style="background: #ffffff11; color: #e6edf3; border: 1px solid #30363d; border-radius: 6px; padding: 2px 6px; font-size: 11px;">On Hold</span>
         </td>
       </tr>
     </tbody>
@@ -113,7 +111,25 @@
       <td align="left" valign="middle">
         <img src="https://img.shields.io/badge/C-000000?style=flat&logo=c&logoColor=white">
         <img src="https://img.shields.io/badge/Python-000000?style=flat&logo=python&logoColor=white">
+      </td>
+    </tr>
+    <tr>
+      <td align="right" valign="middle" style="padding-right: 20px;">
+        <strong>Exploring / On Radar</strong>
+      </td>
+      <td align="left" valign="middle">
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white">
         <img src="https://img.shields.io/badge/NASM-000000?style=flat&logo=assemblyscript&logoColor=white">
+      </td>
+    </tr>
+    <tr>
+      <td align="right" valign="middle" style="padding-right: 20px;">
+        <strong>DevOps</strong>
+      </td>
+      <td align="left" valign="middle">
+        <img src="https://img.shields.io/badge/Docker-000000?style=flat&logo=docker&logoColor=white">
+        <img src="https://img.shields.io/badge/Git-000000?style=flat&logo=git&logoColor=white">
+        <img src="https://img.shields.io/badge/Bash-000000?style=flat&logo=gnubash&logoColor=white">
       </td>
     </tr>
     <tr>
@@ -127,7 +143,6 @@
         <img src="https://img.shields.io/badge/Nmap-000000?style=flat">
         <img src="https://img.shields.io/badge/tcpdump-000000?style=flat">
         <img src="https://img.shields.io/badge/OpenSSH-000000?style=flat&logo=openssh&logoColor=white">
-        <img src="https://img.shields.io/badge/Netcat-000000?style=flat">
         <img src="https://img.shields.io/badge/traceroute-000000?style=flat">
         <img src="https://img.shields.io/badge/WireGuard-000000?style=flat&logo=wireguard&logoColor=white">
         <img src="https://img.shields.io/badge/Bettercap-000000?style=flat">
@@ -139,25 +154,10 @@
       </td>
       <td align="left" valign="middle">
         <img src="https://img.shields.io/badge/Linux-000000?style=flat&logo=linux&logoColor=white">
-        <img src="https://img.shields.io/badge/Bash-000000?style=flat&logo=gnubash&logoColor=white">
+        <img src="https://img.shields.io/badge/SQLite-000000?style=flat&logo=sqlite&logoColor=white">
         <img src="https://img.shields.io/badge/GTK-000000?style=flat&logo=gtk&logoColor=white">
-        <img src="https://img.shields.io/badge/Git-000000?style=flat&logo=git&logoColor=white">
-        <img src="https://img.shields.io/badge/Docker-000000?style=flat&logo=docker&logoColor=white">
         <img src="https://img.shields.io/badge/Vim-000000?style=flat&logo=vim&logoColor=white">
         <img src="https://img.shields.io/badge/Neovim-000000?style=flat&logo=neovim&logoColor=white">
-        <img src="https://img.shields.io/badge/CMake-000000?style=flat&logo=cmake&logoColor=white">
-      </td>
-    </tr>
-    <tr>
-      <td align="right" valign="middle" style="padding-right: 20px;">
-        <strong>Web & Backend</strong>
-      </td>
-      <td align="left" valign="middle">
-        <img src="https://img.shields.io/badge/Django-000000?style=flat&logo=django&logoColor=white">
-        <img src="https://img.shields.io/badge/HTML5-000000?style=flat&logo=html5&logoColor=white">
-        <img src="https://img.shields.io/badge/CSS3-000000?style=flat&logo=css3&logoColor=white">
-        <img src="https://img.shields.io/badge/SQLite-000000?style=flat&logo=sqlite&logoColor=white">
-        <img src="https://img.shields.io/badge/JavaScript-000000?style=flat&logo=javascript&logoColor=white">
       </td>
     </tr>
     <tr>
@@ -166,7 +166,6 @@
       </td>
       <td align="left" valign="middle">
         <img src="https://img.shields.io/badge/GDB-000000?style=flat&logo=gnu&logoColor=white">
-        <img src="https://img.shields.io/badge/radare2-000000?style=flat">
         <img src="https://img.shields.io/badge/checksec-000000?style=flat">
         <img src="https://img.shields.io/badge/Valgrind-000000?style=flat">
       </td>
@@ -251,8 +250,9 @@ Neovim                   14 mins             ███████████�
     <summary>random fact</summary>
     <br>
     <p>Started stargazing recently (Stellarium).</p>
-    <p>slowly reading Spinoza's <i>Ethics</i>.</p>
-    <p></p>~1000-1200 elo chess, 2200+ games.</p>
+    <p>Slowly reading Spinoza's <i>Ethics</i>.</p>
+    <p>Into science & math channels (Veritasium, 3Blue1Brown).</p>
+    <p>~1100-1300 elo chess, 2200+ games.</p>
     <p>MBTI: INTP-T; Enneagram: 4w5.</p>
   </details>
   
