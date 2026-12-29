@@ -222,11 +222,14 @@ Neovim                   14 mins             ███████████�
     <a href="https://tryhackme.com/p/yorjjeartemitt">
       <img src="https://cdn.simpleicons.org/tryhackme" width="32">
     </a>
+    <a href="https://profile.hackthebox.com/profile/01a1a2d8-90e1-716b-9e9b-20918cc322e3">
+      <img src="https://cdn.simpleicons.org/hackthebox/9FEF00" width="32" alt="Hack The Box">
+    </a>
     <a href="https://pwn.college/hacker/165527">
-      <img src="https://pwn.college/themes/dojo_theme/static/img/favicon.png?d=4df92886/000000" width="32">
+      <img src="https://pwn.college/themes/dojo_theme/static/img/favicon.png?d=4df92886" width="32">
     </a>
     <a href="https://www.codewars.com/users/yorjjeartemitt">
-      <img src="https://cdn.simpleicons.org/codewars/000000" width="32">
+      <img src="https://cdn.simpleicons.org/codewars" width="32">
     </a>
     <a href="https://wakatime.com/@ab148549-15c1-4276-868a-2f31062419ff">
       <img src="https://cdn.simpleicons.org/wakatime" width="32">
